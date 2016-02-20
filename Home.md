@@ -7,3 +7,5 @@ where
 Code1=Code2 and
 Code3=Code4
 ```
+
+[[my internal link|internal-ref]]
